@@ -1,0 +1,10 @@
+pandas
+numpy
+seaborn
+matplotlib
+scipy
+statsmodels
+yfinance
+pandas-datareader
+PyPortfolioOpt
+Scikit-Learn
